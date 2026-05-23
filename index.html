@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestros 6 meses</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background: radial-gradient(circle at top,#2a002a,#000);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* FONDO */
+.bg{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background: radial-gradient(circle,#ff4fa3 0%, transparent 60%);
+    opacity:0.08;
+    animation: move 6s infinite alternate;
+    z-index:-1;
+}
+
+@keyframes move{
+    from{transform:scale(1);}
+    to{transform:scale(1.2);}
+}
+
+/* CONTADOR */
+.container{
+    text-align:center;
+    padding:40px 20px;
+}
+
+h1{
+    color:#ff6bb5;
+}
+
+.tree{
+    font-size:90px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.1);}
+    100%{transform:scale(1);}
+}
+
+.counter{
+    font-size:18px;
+    margin-top:10px;
+    color:#ddd;
+}
+
+/* SOBRE */
+#envelope{
+    margin:40px auto;
+    width:250px;
+    height:160px;
+    background:linear-gradient(145deg,#ff4fa3,#ff79c6);
+    border-radius:15px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+    transition:0.5s;
+    text-align:center;
+}
+
+#envelope:hover{
+    transform:scale(1.05);
+}
+
+.envelope-top{
+    font-size:45px;
+    animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-5px);}
+    100%{transform:translateY(0);}
+}
+
+/* ANIMACION ABRIR */
+.open{
+    transform:scale(0.7) rotateX(90deg);
+    opacity:0;
+}
+
+/* CARTA */
+#letter{
+    display:none;
+    padding:30px;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* PDF CONTENT */
+#pdfContent{
+    background:white;
+    color:black;
+    padding:30px;
+    border-radius:12px;
+    width:90%;
+    max-width:500px;
+    margin:auto;
+}
+
+/* BOTON */
+button{
+    padding:12px 18px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(45deg,#ff4fa3,#ff79c6);
+    color:white;
+    margin-top:15px;
+    cursor:pointer;
+}
+
+/* CORAZONES */
+.heart{
+    position:fixed;
+    top:-10px;
+    font-size:20px;
+    color:#ff4fa3;
+    animation: fall linear forwards;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<!-- 🎵 MUSICA OCULTA -->
+<audio id="music" loop>
+    <source src="loveshine.mpeg" type="audio/mp3">
+</audio>
+
+<!-- 🌳 CONTADOR -->
+<div class="container">
+
+    <h1>💗 Nuestro tiempo juntos desde aquel 23 de noviembre</h1>
+
+    <div class="tree">🌳💗</div>
+
+    <div class="counter" id="counter"></div>
+
+</div>
+
+<!-- 💌 SOBRE -->
+<div id="envelope" onclick="openEnvelope()">
+
+    <div class="envelope-top">💌</div>
+
+    <p>TOCA PARA ABRIR EL SOBRE CHIQUITA</p>
+
+</div>
+
+<!-- 💌 CARTA -->
+<div id="letter">
+
+    <div id="pdfContent">
+
+        <h2>💌 Carta para Mi Isis Hermoshaa</h2>
+
+        <p>
+            Desde el 23/11/2025…<br><br>
+
+            cada día contigo ha sido especial.<br><br>
+
+            Gracias por quedarte incluso en la distancia
+            No sabes lo muy feliz que me haces mi amorcito lindo 
+            realmente estos 6 meses que hemos estado junto an sido los mejores
+            a pesar de algunos problemas que hemos tenido algunas veces, 
+            aveces pienso que si te eh echo sentir mal por eso pero
+            prefiero decirte las cosas a vivir nuestra relacion con eso que 
+            torturaria, Sabes mi amooor como todos los 23 de este mes siempre
+            espero esta fecha con muchas ganas por que es un mes mas siendo feliz 
+            con la persona que amo la persona que necesito y con la persona 
+            que me hace feliz, Y Obviamente eres tu chiquita preciosa
+            Mi vida tengo muchas ganas de estar un aniversario 
+            Ahi contigo disfrutando de tu compañia de simplemente 
+            estar a tu lado chiquita, espero con ansias el 
+            poder ir a una plaza juntos a cualquier lado
+            pero contigo ay tambien te quiero pedir disculpitas 
+            por este programita que es de lo mas sencillo 
+            disculpame.. yo tenia otros programas para ti mi amor 
+            pero en el momento que lo estoy haciendo mi 
+            compu esta fallando y es casi imposible hacer 
+            uno con muchas cositas DISCULPAME BEBECITA,
+            corazon yo se que esto no es tanto como tus 
+            tremendas cartas de 100000 paginas JSJSJSJ
+            y pues nada mi vida VAMOS POR MAS MESESITOS JUNTOS 
+            en el transcurso de el dia tratare de mejorarte este regalo babe
+            TE AMO MUCHOOTE MAMII nunca lo olvides Tambien te mandare una cancioncita
+            yy... si le das en descargar recuerdo nose si te funcione bien babe 
+            puede salir todo mal cortado el recuerdo JSJSJ 
+            MI AMOOOR NOS VEMOS EL SIGUIENTE MES CON MAS Y MEJOR 
+            QUE ESTOO, MUAAAACK MI AMOOOR TE AMOOOOOOOOOOOOOOOOOOOOOO
+            .<br><br>
+
+            💗 Te amo muchísimo mas que a nadie mas que a mi propia vida.
+        </p>
+
+    </div>
+
+    <button onclick="downloadPDF()">📄 Descargar recuerdo</button>
+
+</div>
+
+<!-- LIBRERIA PDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script>
+
+/* FECHA */
+const startDate = new Date("2025-11-23T00:00:00");
+
+function updateCounter(){
+
+    let now = new Date();
+    let diff = now - startDate;
+
+    let minutes = Math.floor(diff / 60000);
+    let hours = Math.floor(diff / 3600000);
+    let days = Math.floor(diff / (1000*60*60*24));
+
+    document.getElementById("counter").innerHTML =
+    "💗 " + days + " días | " + hours + " horas | " + minutes + " minutos";
+}
+
+setInterval(updateCounter,1000);
+updateCounter();
+
+/* 💌 ABRIR SOBRE + MUSICA */
+function openEnvelope(){
+
+    document.getElementById("envelope").classList.add("open");
+
+    setTimeout(()=>{
+
+        document.getElementById("envelope").style.display="none";
+        document.getElementById("letter").style.display="block";
+
+        let music = document.getElementById("music");
+        music.play();
+
+    },600);
+}
+
+/* 📄 PDF */
+function downloadPDF(){
+
+    const element = document.getElementById("pdfContent");
+
+    html2pdf()
+    .set({
+        margin: 0.5,
+        filename: 'nuestro-recuerdo.pdf',
+        image: { type: 'jpeg', quality: 1 },
+        html2canvas: { scale: 3, backgroundColor:"#ffffff" },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+    })
+    .from(element)
+    .save();
+
+}
+
+/* 💗 CORAZONES */
+function hearts(){
+
+    let h = document.createElement("div");
+    h.classList.add("heart");
+    h.innerHTML="💗";
+
+    h.style.left = Math.random()*100+"vw";
+    h.style.animationDuration = (Math.random()*3+3)+"s";
+
+    document.body.appendChild(h);
+
+    setTimeout(()=>h.remove(),5000);
+}
+
+setInterval(hearts,300);
+
+</script>
+
+</body>
+</html>
